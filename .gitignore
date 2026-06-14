@@ -1,0 +1,57 @@
+# ---- Gradle ----
+.gradle/
+build/
+*/build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# ---- Android build outputs ----
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# ---- Local config (machine-specific; never commit) ----
+local.properties
+
+# ---- Android Studio / IntelliJ ----
+*.iml
+.idea/*
+# keep a couple of shareable IDE files if you want them tracked:
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/libraries/
+.idea/caches/
+.idea/modules.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/misc.xml
+.idea/deploymentTargetDropdown.xml
+
+# ---- Signing / secrets (IMPORTANT: never commit these) ----
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+*.p12
+
+# ---- Logs / temp ----
+*.log
+*.hprof
+.DS_Store
+Thumbs.db
+
+# ---- Kotlin ----
+.kotlin/
